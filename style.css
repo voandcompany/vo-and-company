@@ -13,7 +13,7 @@ h1,h2,h3,p,figure{margin:0}
 .skip:focus{top:12px}
 .header{position:sticky;top:0;z-index:10;background:var(--black);color:#fff}
 .nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:25px;border-bottom:1px solid #ffffff19}
-.brand{display:inline-flex;align-items:center;gap:11px;font-family:var(--heading);font-weight:700;font-size:24px;letter-spacing:-.075em;line-height:1;white-space:nowrap}
+.brand{display:inline-flex;align-items:center;gap:11px;font-family:var(--heading);font-weight:700;font-size:24px;letter-spacing:-.045em;line-height:1;white-space:nowrap}
 .brand-symbol{position:relative;width:28px;height:28px;flex:none}
 .brand-symbol:before,.brand-symbol:after{content:'';position:absolute;display:block;top:2px;height:24px;clip-path:polygon(0 15%,100% 0,100% 85%,0 100%)}
 .brand-symbol:before{width:15px;left:0;background:currentColor}
@@ -27,7 +27,7 @@ nav a{padding:11px 0;transition:color .2s}nav a:hover{color:#fff}
 .hero-inner{display:grid;grid-template-columns:1.03fr 1fr;gap:57px;align-items:center}
 .hero-text{padding:14px 0 24px}
 .eyebrow{font-size:14px;color:#bcc5d1;margin-bottom:27px;font-weight:400}
-h1{font-family:var(--heading);font-size:clamp(3.5rem,6.8vw,6.4rem);font-weight:700;line-height:.99;letter-spacing:-.085em;margin-bottom:29px}
+h1{font-family:var(--heading);font-size:clamp(3.5rem,6.8vw,6.4rem);font-weight:700;line-height:1.02;letter-spacing:-.065em;margin-bottom:29px}
 h1 span{color:var(--blue)}
 .hero-description{font-size:19px;line-height:1.6;color:#c2c7d1;max-width:450px;margin-bottom:32px}
 .button{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 21px;font-size:14px;font-weight:700;border-radius:7px;transition:background .2s,color .2s}
@@ -39,11 +39,11 @@ h1 span{color:var(--blue)}
 .company{background:#fff}
 .company-inner{display:grid;grid-template-columns:1fr 3fr;gap:50px;align-items:start}
 .section-label{font-size:14px;font-weight:700;letter-spacing:-.025em;color:#606773;margin-top:12px}
-.statement{font-family:var(--heading);font-size:clamp(2.2rem,4.5vw,4.1rem);font-weight:700;line-height:1.08;letter-spacing:-.075em;max-width:850px;margin-bottom:23px}
+.statement{font-family:var(--heading);font-size:clamp(2.2rem,4.5vw,4.1rem);font-weight:700;line-height:1.12;letter-spacing:-.055em;max-width:850px;margin-bottom:23px}
 .company-copy{font-size:18px;line-height:1.7;color:var(--muted);max-width:750px}
 .portfolio{background:var(--light)}
 .section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:35px}
-.section-head h2,.contact h2{font-family:var(--heading);font-size:clamp(2.2rem,4.4vw,3.75rem);line-height:1.08;font-weight:700;letter-spacing:-.07em}
+.section-head h2,.contact h2{font-family:var(--heading);font-size:clamp(2.2rem,4.4vw,3.75rem);line-height:1.08;font-weight:700;letter-spacing:-.055em}
 .section-head p{color:var(--muted);font-size:16px;max-width:400px}
 .venture{display:grid;grid-template-columns:1fr 1.03fr;border-radius:9px;overflow:hidden;background:white;min-height:275px}
 .venture-brand{display:flex;align-items:center;justify-content:center;color:#fff;background:#15263d;padding:38px 28px}
@@ -51,7 +51,7 @@ h1 span{color:var(--blue)}
 .venture-info{display:flex;flex-direction:column;justify-content:center;padding:38px 45px}
 .category{font-size:13px;color:#606773;margin-bottom:14px}
 .venture-info h3{font-family:var(--heading);font-weight:700;letter-spacing:-.055em;font-size:29px;line-height:1.16;margin-bottom:15px}
-.venture-info p:last-child{color:var(--muted);font-size:16px;line-height:1.65}
+.venture-info p:not(.category){color:var(--muted);font-size:16px;line-height:1.65}
 .portfolio-note{font-size:14px;color:var(--muted);margin-top:19px}
 .approach{background:white}
 .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
@@ -69,5 +69,25 @@ h1 span{color:var(--blue)}
 .footer p,.footer .back-top{font-size:13px;color:#adb4c0}
 .footer .back-top:hover{color:white}
 @media(max-width:950px){.wrap{width:calc(100% - 72px)}.hero-inner{gap:28px}.hero{padding:58px 0 68px}.hero-visual{height:370px}.section{padding:65px 0}.company-inner{grid-template-columns:1fr 3fr;gap:28px}.venture-info{padding:32px 28px}nav{gap:22px}.principles{gap:22px}}
-@media(max-width:700px){html{scroll-padding-top:72px}.wrap{width:calc(100% - 40px)}.nav{min-height:72px}.brand{font-size:22px}.brand-symbol{transform:scale(.9);margin-right:-2px}.menu-toggle{display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;border:1px solid #ffffff2a;background:none;width:42px;height:40px;border-radius:6px;cursor:pointer}.menu-toggle span{width:18px;height:1px;background:#fff}.nav nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--black);padding:8px 20px 22px;flex-direction:column;align-items:stretch;gap:2px;border-bottom:1px solid #ffffff25}.nav nav.open{display:flex}.nav nav a{font-size:16px;padding:12px 0}.nav nav .nav-contact{padding:10px 14px;margin-top:6px;text-align:center}.hero{padding:43px 0 36px}.hero-inner{grid-template-columns:1fr;gap:30px}.hero-text{padding:0}.eyebrow{margin-bottom:22px;font-size:13px}h1{font-size:clamp(3.65rem,12.6vw,5.4rem);margin-bottom:22px;letter-spacing:-.075em}.hero-description{font-size:17px;margin-bottom:23px}.hero-visual{height:clamp(230px,65vw,390px)}.section{padding:49px 0}.company-inner,.contact-inner{grid-template-columns:1fr;gap:16px}.section-label{margin:0}.statement{font-size:clamp(2.1rem,8.3vw,3rem);margin-bottom:16px}.company-copy{font-size:16px}.section-head{align-items:flex-start;flex-direction:column;gap:12px;margin-bottom:25px}.section-head h2,.contact h2{font-size:37px}.venture{grid-template-columns:1fr}.venture-brand{min-height:166px;padding:32px 18px}.venture-brand span{font-size:clamp(2.5rem,10vw,3.75rem)}.venture-info{padding:25px}.venture-info h3{font-size:25px}.principles{grid-template-columns:1fr;gap:25px}.principles article{padding-top:18px}.principles h3{font-size:24px;margin-bottom:8px}.contact{padding:40px 0}.contact-inner p{font-size:16px}.footer-inner{flex-wrap:wrap;gap:18px}.footer p{order:3;width:100%}.footer .brand{font-size:19px}}
+@media(max-width:700px){html{scroll-padding-top:72px}.wrap{width:calc(100% - 40px)}.nav{min-height:72px}.brand{font-size:22px}.brand-symbol{transform:scale(.9);margin-right:-2px}.menu-toggle{display:flex;flex-direction:column;gap:6px;align-items:center;justify-content:center;border:1px solid #ffffff2a;background:none;width:42px;height:40px;border-radius:6px;cursor:pointer}.menu-toggle span{width:18px;height:1px;background:#fff}.nav nav{display:none;position:absolute;top:72px;left:0;right:0;background:var(--black);padding:8px 20px 22px;flex-direction:column;align-items:stretch;gap:2px;border-bottom:1px solid #ffffff25}.nav nav.open{display:flex}.nav nav a{font-size:16px;padding:12px 0}.nav nav .nav-contact{padding:10px 14px;margin-top:6px;text-align:center}.hero{padding:43px 0 36px}.hero-inner{grid-template-columns:1fr;gap:30px}.hero-text{padding:0}.eyebrow{margin-bottom:22px;font-size:13px}h1{font-size:clamp(3.65rem,12.6vw,5.4rem);margin-bottom:22px;letter-spacing:-.055em}.hero-description{font-size:17px;margin-bottom:23px}.hero-visual{height:clamp(230px,65vw,390px)}.section{padding:49px 0}.company-inner,.contact-inner{grid-template-columns:1fr;gap:16px}.section-label{margin:0}.statement{font-size:clamp(2.1rem,8.3vw,3rem);margin-bottom:16px}.company-copy{font-size:16px}.section-head{align-items:flex-start;flex-direction:column;gap:12px;margin-bottom:25px}.section-head h2,.contact h2{font-size:37px}.venture{grid-template-columns:1fr}.venture-brand{min-height:166px;padding:32px 18px}.venture-brand span{font-size:clamp(2.5rem,10vw,3.75rem)}.venture-info{padding:25px}.venture-info h3{font-size:25px}.principles{grid-template-columns:1fr;gap:25px}.principles article{padding-top:18px}.principles h3{font-size:24px;margin-bottom:8px}.contact{padding:40px 0}.contact-inner p{font-size:16px}.footer-inner{flex-wrap:wrap;gap:18px}.footer p{order:3;width:100%}.footer .brand{font-size:19px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* A restrained editorial finish; existing brand and layout retained. */
+:root{--light:#f5f6f8;--muted:#515965}
+.header{background:#101317f7;backdrop-filter:blur(12px)}
+.hero{background:radial-gradient(ellipse at 74% 22%,#1a253b 0%,#101317 64%)}
+.hero-visual{border:1px solid #a9bdff25;box-shadow:0 18px 60px #0005}
+.hero .eyebrow{color:#a9bdff;letter-spacing:.045em}
+.hero .button{gap:24px}
+.hero .button span{font-size:17px;line-height:1}
+.venture{grid-template-columns:0.94fr 1.06fr;border:1px solid #dce0e6}
+.venture-brand{background:#0b1e2c}
+.venture-brand span{letter-spacing:-.055em}
+.venture-info .category{font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:#525d70;font-weight:700}
+.venture-link{display:inline-flex;align-items:center;align-self:flex-start;gap:10px;margin-top:20px;font-size:14px;line-height:1.5;font-weight:700;color:#3852b9;border-bottom:1px solid #aab9e9;padding:4px 0;transition:color .2s,border-color .2s}
+.venture-link:hover{color:#1e3489;border-color:#1e3489}
+.principles article{border-top:2px solid #d8def2}
+.contact{background:#e8edff;border-top:1px solid #d9e0fc}
+.footer .brand{letter-spacing:-.045em}
+@media(max-width:700px){.venture{grid-template-columns:1fr}.hero .eyebrow{letter-spacing:.025em}.hero-visual{box-shadow:0 10px 35px #0004}.venture-link{margin-top:17px}.hero h1{font-size:clamp(3rem,12.6vw,5.4rem)}}
+@media(max-width:350px){.wrap{width:calc(100% - 32px)}.hero h1{font-size:clamp(2.65rem,12vw,3rem)}.brand{font-size:20px}}
