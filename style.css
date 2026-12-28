@@ -95,7 +95,7 @@ h1 span{color:var(--blue)}
 
 /* Preserve distinct visual identities across the portfolio. */
 .venture + .venture{margin-top:20px}
-.venture-brand--orchard{background:#faf5e9;color:#344a36}
+.venture-brand--orchard{min-width:0;background:#faf5e9;color:#344a36}
 .venture-brand--orchard img{display:block;width:min(100%,475px);height:auto;object-fit:contain}
 .venture-orchard .venture-link{color:#344a36;border-color:#b9c7b6}
 .venture-orchard .venture-link:hover{color:#1d3220;border-color:#344a36}
