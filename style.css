@@ -91,3 +91,12 @@ h1 span{color:var(--blue)}
 .footer .brand{letter-spacing:-.045em}
 @media(max-width:700px){.venture{grid-template-columns:1fr}.hero .eyebrow{letter-spacing:.025em}.hero-visual{box-shadow:0 10px 35px #0004}.venture-link{margin-top:17px}.hero h1{font-size:clamp(3rem,12.6vw,5.4rem)}}
 @media(max-width:350px){.wrap{width:calc(100% - 32px)}.hero h1{font-size:clamp(2.65rem,12vw,3rem)}.brand{font-size:20px}}
+
+
+/* Preserve distinct visual identities across the portfolio. */
+.venture + .venture{margin-top:20px}
+.venture-brand--orchard{background:#faf5e9;color:#344a36}
+.venture-brand--orchard img{display:block;width:min(100%,475px);height:auto;object-fit:contain}
+.venture-orchard .venture-link{color:#344a36;border-color:#b9c7b6}
+.venture-orchard .venture-link:hover{color:#1d3220;border-color:#344a36}
+@media(max-width:700px){.venture + .venture{margin-top:16px}.venture-brand--orchard img{width:min(100%,380px)}}
