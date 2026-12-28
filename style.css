@@ -100,3 +100,10 @@ h1 span{color:var(--blue)}
 .venture-orchard .venture-link{color:#344a36;border-color:#b9c7b6}
 .venture-orchard .venture-link:hover{color:#1d3220;border-color:#344a36}
 @media(max-width:700px){.venture + .venture{margin-top:16px}.venture-brand--orchard img{width:min(100%,380px)}}
+
+/* vo edtech — light background and approved brand palette. */
+.venture-brand--edtech{min-width:0;background:#f6f8f7;color:#263442}
+.venture-brand--edtech img{display:block;width:min(100%,475px);height:auto;object-fit:contain}
+.venture-edtech .venture-link{color:#155e75;border-color:#9cc9ce}
+.venture-edtech .venture-link:hover{color:#263442;border-color:#155e75}
+@media(max-width:700px){.venture-brand--edtech img{width:min(100%,380px)}}
