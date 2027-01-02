@@ -19,20 +19,21 @@ a:hover,summary:hover{color:var(--rust)}
 .bar{justify-content:space-between;min-height:86px;position:relative}
 .team,details{border-top:1px solid var(--line)}
 header .bar{border-bottom:1px solid var(--line)}
-.brand{gap:9px;font:700 29px/1 var(--serif);letter-spacing:-.05em;white-space:nowrap}
+.brand{gap:.16em;font:400 36px/1 var(--serif);letter-spacing:-.055em;white-space:nowrap}
+.brand span{font-style:italic;font-size:.87em}
 header a,.button{text-decoration:none}
 nav,.links{gap:clamp(18px,3vw,38px);font-size:15px}
 nav a:hover{text-decoration:underline}
 .menu-toggle{display:none}
-.hero,.split,.businesses,.people{display:grid;gap:clamp(24px,4vw,62px)}
-.hero{grid-template-columns:4fr 5fr;align-items:center;padding-block:clamp(48px,6vw,92px)}
-.hero img{mix-blend-mode:multiply;mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent),linear-gradient(transparent,#000 4%,#000 96%,transparent);mask-composite:intersect}
+.split,.businesses,.people{display:grid;gap:clamp(24px,4vw,62px)}
+.hero{text-align:center;padding-block:clamp(78px,8.5vw,136px)}
+.hero .label{color:var(--pine);letter-spacing:.2em;margin-bottom:28px}
 .label,.role{color:var(--rust);font-weight:700;font-size:14px}
 .label{text-transform:uppercase;letter-spacing:.14em;font-size:12px;margin-bottom:1.3rem}
 h1,h2,h3,.signature{font-family:var(--serif);font-weight:400;line-height:1.05;letter-spacing:-.045em}
-h1{font-size:clamp(60px,7.6vw,102px);line-height:.98}
-em{color:var(--rust)}
-.intro{font-size:clamp(17px,1.5vw,20px);max-width:415px;margin:24px 0 30px}
+h1{font-size:clamp(60px,9vw,126px);line-height:.98}
+h1 em{color:var(--pine)}
+.intro{font-size:clamp(17px,1.5vw,20px);max-width:570px;margin:30px auto 34px;text-wrap:balance}
 .button{display:inline-flex;align-items:center;gap:22px;border-radius:40px;background:var(--pine);color:white;padding:13px 23px;font-size:15px}
 .button:hover{background:var(--rust);color:white}
 h2{font-size:clamp(40px,4.5vw,62px)}
@@ -66,8 +67,8 @@ footer .bar{border-top:1px solid #ffffff45;font-size:14px}
  .businesses{grid-template-columns:1fr;gap:36px}
  .businesses article{display:grid;grid-template-columns:38% 1fr;gap:12px 24px}
  .logo{grid-row:span 2;align-self:center}
- .hero{grid-template-columns:1fr 1fr}
- .brand{font-size:25px}
+
+ .brand{font-size:30px}
  nav{font-size:14px}
 }
 @media(max-width:760px){
@@ -76,11 +77,11 @@ footer .bar{border-top:1px solid #ffffff45;font-size:14px}
  nav{display:none;position:absolute;inset:100% 0 auto;z-index:2;background:var(--paper);box-shadow:0 12px 18px #152f2314;padding:10px 20px 20px}
  nav.open{display:grid;gap:0}
  nav a{padding:12px 0;border-bottom:1px solid var(--line)}
- .hero,.split{grid-template-columns:1fr}
- .hero{padding-block:40px;gap:30px}
- h1{font-size:clamp(58px,14vw,84px)}
- .hero img{width:min(100%,470px);margin:auto}
- .intro{max-width:520px;margin:18px 0 24px}
+ .split{grid-template-columns:1fr}
+ .hero{padding-block:70px}
+ h1 span{display:block}
+ h1{font-size:clamp(42px,15vw,88px)}
+ .intro{max-width:520px;margin:24px auto 30px}
  .people,.businesses{margin-top:28px}
 }
 @media(max-width:600px){
@@ -88,8 +89,7 @@ footer .bar{border-top:1px solid #ffffff45;font-size:14px}
  .businesses article{display:flex;gap:16px}
  .bell{font-size:10vw}
  .logo{padding-inline:12%}
- .brand{font-size:23px;gap:5px}
- .brand img{width:30px}
+ .brand{font-size:clamp(23px,6.9vw,30px)}
  footer .bar{font-size:12px}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
